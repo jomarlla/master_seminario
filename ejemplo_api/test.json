@@ -1,0 +1,169 @@
+c:\tmp>python test.py
+
+--- REQUEST 1 ---
+{
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "headers": {
+    "Authorization": "Bearer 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",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "model": "minimax/minimax-m2.5:free",
+    "messages": [
+      {
+        "role": "user",
+        "content": "How many r's are in the word 'strawberry'?"
+      }
+    ],
+    "reasoning": {
+      "enabled": true
+    }
+  }
+}
+
+--- RESPONSE 1 ---
+{
+  "id": "gen-1774867456-20AiKpNY9XNNRGkEAXp4",
+  "object": "chat.completion",
+  "created": 1774867456,
+  "model": "minimax/minimax-m2.5-20260211:free",
+  "provider": "OpenInference",
+  "system_fingerprint": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "There are **three** r’s in the word “strawberry.” (One in “straw” and two in “berry.”)",
+        "refusal": null,
+        "reasoning": "The user asks: \"How many r's are in the word 'strawberry'?\" The answer is straightforward: we need to count occurrences of the letter 'r' in the spelled word. The word \"strawberry\": s t r a w b e r r y? Let's check letters: s t r a w b e r r y. Indeed \"strawberry\": s-t-r-a-w-b-e-r-r-y. There's an \"r\" after \"t\": r, and then two r's at the end: r r. That is three r's. Wait careful: The word \"strawberry\" is spelled s-t-r-a-w-b-e-r-r-y. Yes that's 3 r's. There is no other r in \"strawberry\"? Actually \"strawberry\" also has an r in \"straw\"? It's s-t-r-a-w... So yes there's one r at position 3. Then after b e, r r (two). So total three. Thus answer: 3. Provide answer succinctly.\n\nBut maybe check the possibility of a trick: Are we counting lowercase r? The question: \"How many r's are in the word 'strawberry'?\" Most likely answer: 3. So answer.\n\nThus we will respond accordingly.\n\nBut also maybe mention it's 3 because there is \"r\" in \"straw\", and two in \"berry\". Provide answer.\n\nThus final answer: There are three r's.\n",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "The user asks: \"How many r's are in the word 'strawberry'?\" The answer is straightforward: we need to count occurrences of the letter 'r' in the spelled word. The word \"strawberry\": s t r a w b e r r y? Let's check letters: s t r a w b e r r y. Indeed \"strawberry\": s-t-r-a-w-b-e-r-r-y. There's an \"r\" after \"t\": r, and then two r's at the end: r r. That is three r's. Wait careful: The word \"strawberry\" is spelled s-t-r-a-w-b-e-r-r-y. Yes that's 3 r's. There is no other r in \"strawberry\"? Actually \"strawberry\" also has an r in \"straw\"? It's s-t-r-a-w... So yes there's one r at position 3. Then after b e, r r (two). So total three. Thus answer: 3. Provide answer succinctly.\n\nBut maybe check the possibility of a trick: Are we counting lowercase r? The question: \"How many r's are in the word 'strawberry'?\" Most likely answer: 3. So answer.\n\nThus we will respond accordingly.\n\nBut also maybe mention it's 3 because there is \"r\" in \"straw\", and two in \"berry\". Provide answer.\n\nThus final answer: There are three r's.\n",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 51,
+    "completion_tokens": 334,
+    "total_tokens": 385,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 263,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
+
+--- REQUEST 2 ---
+{
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "headers": {
+    "Authorization": "Bearer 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",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "model": "minimax/minimax-m2.5:free",
+    "messages": [
+      {
+        "role": "user",
+        "content": "How many r's are in the word 'strawberry'?"
+      },
+      {
+        "role": "assistant",
+        "content": "There are **three** r’s in the word “strawberry.” (One in “straw” and two in “berry.”)",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "The user asks: \"How many r's are in the word 'strawberry'?\" The answer is straightforward: we need to count occurrences of the letter 'r' in the spelled word. The word \"strawberry\": s t r a w b e r r y? Let's check letters: s t r a w b e r r y. Indeed \"strawberry\": s-t-r-a-w-b-e-r-r-y. There's an \"r\" after \"t\": r, and then two r's at the end: r r. That is three r's. Wait careful: The word \"strawberry\" is spelled s-t-r-a-w-b-e-r-r-y. Yes that's 3 r's. There is no other r in \"strawberry\"? Actually \"strawberry\" also has an r in \"straw\"? It's s-t-r-a-w... So yes there's one r at position 3. Then after b e, r r (two). So total three. Thus answer: 3. Provide answer succinctly.\n\nBut maybe check the possibility of a trick: Are we counting lowercase r? The question: \"How many r's are in the word 'strawberry'?\" Most likely answer: 3. So answer.\n\nThus we will respond accordingly.\n\nBut also maybe mention it's 3 because there is \"r\" in \"straw\", and two in \"berry\". Provide answer.\n\nThus final answer: There are three r's.\n",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "Are you sure? Think carefully."
+      }
+    ],
+    "reasoning": {
+      "enabled": true
+    }
+  }
+}
+
+--- RESPONSE 2 ---
+{
+  "id": "gen-1774867464-pe734h1VrE3by53vLCpb",
+  "object": "chat.completion",
+  "created": 1774867464,
+  "model": "minimax/minimax-m2.5-20260211:free",
+  "provider": "OpenInference",
+  "system_fingerprint": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Yes, I'm sure. Let me spell it out:\n\n**s-t-r-a-w-b-e-r-r-y**\n\n- The 3rd letter is **r** (1st r)\n- The 8th letter is **r** (2nd r)\n- The 9th letter is **r** (3rd r)\n\nThere are **3 r's** in \"strawberry.\"",
+        "refusal": null,
+        "reasoning": "Let me carefully count the letters in \"strawberry\":\n\ns-t-r-a-w-b-e-r-r-y\n\nLet me go through each letter:\n1. s\n2. t\n3. r - that's the first r\n4. a\n5. w\n6. b\n7. e\n8. r - that's the second r\n9. r - that's the third r\n10. y\n\nSo there are 3 r's in the word \"strawberry.\"\n\nWait, let me double-check. The word is spelled S-T-R-A-W-B-E-R-R-Y.\n\n- s\n- t\n- r (1)\n- a\n- w\n- b\n- e\n- r (2)\n- r (3)\n- y\n\nYes, there are definitely 3 r's. My original answer was correct.\n",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "Let me carefully count the letters in \"strawberry\":\n\ns-t-r-a-w-b-e-r-r-y\n\nLet me go through each letter:\n1. s\n2. t\n3. r - that's the first r\n4. a\n5. w\n6. b\n7. e\n8. r - that's the second r\n9. r - that's the third r\n10. y\n\nSo there are 3 r's in the word \"strawberry.\"\n\nWait, let me double-check. The word is spelled S-T-R-A-W-B-E-R-R-Y.\n\n- s\n- t\n- r (1)\n- a\n- w\n- b\n- e\n- r (2)\n- r (3)\n- y\n\nYes, there are definitely 3 r's. My original answer was correct.\n",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 97,
+    "completion_tokens": 259,
+    "total_tokens": 356,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 138,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
